@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kasir Toko Buah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Kasir Toko Buah</h2>
+
+
+
+    <div class="form">
+        <select id="namaBarang">
+            <option value="Apel" data-harga="10000">Apel - 10.000</option>
+            <option value="Jeruk" data-harga="8000">Jeruk - 8.000</option>
+            <option value="Mangga" data-harga="12000">Mangga - 12.000</option>
+        </select>
+
+        <input type="number" id="jumlah" placeholder="Jumlah">
+        <input type="number" id="diskon" placeholder="Diskon (%)">
+
+        <button onclick="tambah()">Tambah</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Barang</th>
+                <th>Harga</th>
+                <th>Jumlah</th>
+                <th>Subtotal</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tabel"></tbody>
+    </table>
+
+    <p id="total">Total: Rp 0</p>
+
+    <button onclick="cetakStruk()">Cetak Struk</button>
+</div>
+
+<!-- AREA STRUK PRINT -->
+<div id="struk" class="struk">
+    <img id="logoPreview" width="80"><br>
+    <h3>Toko Buah Nusantara</h3>
+    <p id="tanggal"></p>
+    <div id="isiStruk"></div>
+    <hr>
+    <p id="totalStruk"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
